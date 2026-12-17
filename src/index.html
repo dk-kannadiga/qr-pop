@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#faf8f1">
+<title>QR Pop — Custom QR Code Generator</title>
+<meta name="description" content="Create colorful QR codes with custom eyes, pixels, gradients, frames and logos. Check and download PNG, SVG, PDF, JPG or WebP files, right on your device.">
+<link rel="icon" href="data:image/svg+xml,{{favicon}}">
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topin">
+    <div class="wordmark">{{brand}}<span>QR Pop</span></div>
+    <div class="actions">
+      <button class="plain" data-do="help" aria-label="How it works" title="How it works"><i data-icon="CircleHelp"></i><span>How it works</span></button>
+      <button class="puff" data-do="saved"><i data-icon="Bookmark"></i>My designs</button>
+      <button class="plain square" data-do="theme" aria-label="Switch color theme" title="Switch color theme"><i data-icon="Moon"></i></button>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="intro">
+    <div class="slogan"><h1>Make it <span>pop!</span></h1>
+      <svg class="buddy" aria-hidden="true" viewBox="-4 -4 108 108">
+        <g transform="rotate(11 50 50)" stroke="#17151b" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M37 17C34 -1 63 -4 64 16C78 1 100 23 82 37C102 35 105 65 83 64C100 79 79 101 64 84C66 103 35 104 36 83C22 100 1 80 17 64C-4 66 -4 34 17 36C1 21 21 0 37 17Z" fill="#19141e" transform="translate(2 3)"/>
+          <path d="M37 17C34 -1 63 -4 64 16C78 1 100 23 82 37C102 35 105 65 83 64C100 79 79 101 64 84C66 103 35 104 36 83C22 100 1 80 17 64C-4 66 -4 34 17 36C1 21 21 0 37 17Z" fill="#ffdf37"/>
+          <g fill="#17151b" stroke="none"><ellipse cx="39" cy="41" rx="4.2" ry="8.3"/><ellipse cx="61" cy="41" rx="4.2" ry="8.3"/></g>
+          <path d="M29 55C36 75 63 75 71 55M26 57L32 53M68 53L74 57" fill="none"/>
+        </g>
+      </svg>
+    </div>
+    <div class="actions toolbar">
+      <button class="plain square" disabled data-do="undo" title="Undo (Ctrl+Z)" aria-label="Undo"><i data-icon="Undo2"></i></button>
+      <button class="plain square" disabled data-do="redo" title="Redo (Ctrl+Shift+Z)" aria-label="Redo"><i data-icon="Redo2"></i></button>
+      <span class="divider"></span>
+      <button class="plain" data-do="reset" title="Reset design" aria-label="Reset design"><i data-icon="RotateCcw"></i><span>Reset</span></button>
+      <button class="puff surprise" data-do="surprise"><i data-icon="Dices"></i>Surprise me</button>
+    </div>
+  </section>
+  <div class="studio">
+    <div class="editing">
+      <section class="card editor content">
+        <div class="heading"><h2>Your content</h2><button class="plain small" data-do="bulk"><i data-icon="Layers"></i>Bulk create</button></div>
+        <div class="types" id="types" aria-label="Content type"></div>
+        <div id="fields" class="fields"></div>
+        <p id="validation" role="status" hidden></p>
+      </section>
+      <section class="card editor custom">
+        <div class="heading"><h2>Customize</h2><button class="plain small" data-do="settings" title="QR settings"><i data-icon="SlidersHorizontal"></i>Settings</button></div>
+        <div class="tabs" id="tabs" aria-label="Customize QR design"></div>
+        <div id="options"></div>
+      </section>
+    </div>
+    <aside class="card preview" id="preview">
+      <div class="heading">
+        <h2><span class="live"></span>Live preview</h2>
+        <div class="actions">
+          <button class="puff square" data-do="save" aria-label="Save design" title="Save design"><i data-icon="BookmarkPlus"></i></button>
+          <button class="puff square" data-do="zoom" aria-label="Expand preview" title="Expand preview"><i data-icon="Maximize"></i></button>
+        </div>
+      </div>
+      <div class="stage">
+        <div class="sheet" id="sheet"><img id="code" alt="Your generated QR code"><div id="empty" hidden><i data-icon="QrCode"></i><p>Enter your content to generate a code.</p></div></div>
+        <svg class="squiggle" aria-hidden="true" viewBox="0 0 86 100" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M14 76C45 92 51 58 32 58C11 58 22 93 60 45L69 31M54 35L70 29L71 46" stroke-width="4.5" stroke="#18151c"/>
+        </svg>
+        <svg class="sticker" aria-hidden="true" viewBox="0 0 104 100" stroke="#15111b" stroke-linejoin="round" stroke-width="4">
+          <g transform="rotate(14 52 49)">
+            <path d="M46 9Q51 -2 56 9L67 32L92 35Q104 37 95 46L76 64L80 89Q81 99 71 94L51 82L29 94Q20 99 21 89L25 64L7 46Q-2 37 10 35L35 32Z" transform="translate(2 3)" fill="#15111b"/>
+            <path d="M46 9Q51 -2 56 9L67 32L92 35Q104 37 95 46L76 64L80 89Q81 99 71 94L51 82L29 94Q20 99 21 89L25 64L7 46Q-2 37 10 35L35 32Z" fill="#ff8dca"/>
+            <path d="M17 42L35 40M43 34L50 18" stroke="#fff4fc" stroke-linecap="round" fill="none"/>
+          </g>
+        </svg>
+      </div>
+      <div class="status-line"><button class="plain status" data-do="check" id="status" aria-live="polite">Checking scan…</button></div>
+      <div class="file-options">
+        <label class="select"><span class="sr">File format</span><i data-icon="FileImage"></i><select id="format" aria-label="File format"><option>PNG</option><option>SVG</option><option>PDF</option><option>JPG</option><option>WebP</option></select><i data-icon="ChevronDown"></i></label>
+        <label class="select"><span class="sr">Export width</span><i data-icon="Scaling"></i><select id="width" aria-label="Export width"><option value="256">256 px</option><option value="512">512 px</option><option value="1024" selected>1024 px</option><option value="2048">2048 px</option><option value="4096">4096 px</option></select><i data-icon="ChevronDown"></i></label>
+      </div>
+      <div class="downloads">
+        <button class="puff download" data-do="download"><i data-icon="Download"></i>Download QR</button>
+        <button class="puff square copy" data-do="copy" aria-label="Copy QR as PNG" title="Copy QR as PNG"><i data-icon="Copy"></i></button>
+      </div>
+    </aside>
+  </div>
+  <footer><span><i data-icon="ShieldCheck"></i>Generated on your device</span><span>Made with <i data-icon="Heart"></i> by DK</span></footer>
+</main>
+<button id="float" class="puff" data-do="zoom" hidden><img alt="" id="floatimg">Preview</button>
+<input id="logo-file" type="file" accept=".jpg,.jpeg,.png,.webp,.gif,.svg" hidden>
+<dialog id="modal" aria-labelledby="title"><div class="heading"><h2 id="title"></h2><button class="plain square" data-do="close" aria-label="Close"><i data-icon="X"></i></button></div><div id="dialog-body"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<noscript>Turn on JavaScript to use QR Pop.</noscript>
+<script>/*APP*/</script>
+</body>
+</html>
